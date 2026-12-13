@@ -15,17 +15,13 @@ java Main
 
 Pilih tujuan, isi nama, lalu atur jumlah tiket dari 1 sampai 10. Klik **Pesan tiket** atau tekan **Enter** di kolom nama. **Reset** mengembalikan formulir ke kondisi awal tanpa menghapus riwayat. Riwayat hilang ketika jendela ditutup.
 
-## Cara menjelaskan kode
+## Penerapan yang digunakan
 
 Main.java membuka jendela. Loket.java menyusun komponen dan menangani tindakan pengguna.
+| Penerapan |
+|---|
+| FlowLayout menyusun tombol dalam baris. |
+| Loket menerapkan ActionListener. Semua tombol terhubung ke objek yang sama melalui addActionListener(this). |
+| Tombol tambah dan kurang mengubah jumlah tiket. JLabel menampilkan hasil perhitungan. |
+| Tombol pesan dan Enter menjalankan proses yang sama. JTextArea menyimpan tampilan riwayat melalui append(). |
 
-| Slide | Penerapan |
-|---|---|
-| 28 | FlowLayout menyusun tombol dalam baris. |
-| 48–49 | Loket menerapkan ActionListener. Semua tombol terhubung ke objek yang sama melalui addActionListener(this). |
-| 54 | Tombol tambah dan kurang mengubah jumlah tiket. JLabel menampilkan hasil perhitungan. |
-| 55 | Tombol pesan dan Enter menjalankan proses yang sama. JTextArea menyimpan tampilan riwayat melalui append(). |
-
-### Contoh saat presentasi
-
-Ketika tombol tambah diklik, tombol itu menjadi sumber kejadian. Swing membuat ActionEvent dan memanggil actionPerformed. Program memeriksa e.getSource() untuk mengetahui tombol yang diklik. Jika jumlah masih di bawah 10, jumlah bertambah satu. Metode tampilkanTotal() memperbarui label. Misalnya, dua tiket Penacony menghasilkan 2 × 2500 = 5000 Cr.
